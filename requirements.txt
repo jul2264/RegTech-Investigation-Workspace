@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-chroma
+chromadb
+streamlit
+pandas
+pydantic
+python-dotenv
+openai
+tiktoken
+sentence-transformers
+faker
+langchain-openai

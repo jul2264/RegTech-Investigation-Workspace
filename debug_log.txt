@@ -1,0 +1,44 @@
+DEBUG: Starting Debug Script
+DEBUG: CRITICAL ERROR: 6 validation errors for CustomerKYC
+first_name
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+last_name
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+date_of_birth
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+annual_income
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+address
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+account_opened_date
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+Traceback (most recent call last):
+  File "D:\Computers\AI-Based Projects\sar_project\debug_structuring.py", line 14, in debug_with_logging
+    kyc = CustomerKYC(customer_id="ADV-001", risk_rating="Low", occupation="Teacher")
+  File "D:\Computers\AI-Based Projects\.venv\Lib\site-packages\pydantic\main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 6 validation errors for CustomerKYC
+first_name
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+last_name
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+date_of_birth
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+annual_income
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+address
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+account_opened_date
+  Field required [type=missing, input_value={'customer_id': 'ADV-001'...'occupation': 'Teacher'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
